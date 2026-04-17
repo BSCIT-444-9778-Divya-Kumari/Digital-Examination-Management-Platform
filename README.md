@@ -1,20 +1,18 @@
-# Online-Exam-System-
-Online examination system is an app for setup online quiz with so many functionality.
-It is a PHP project with C, Java, Python, Data Structures, DBMS, and Networking quizzes.
+# Digital-Examination-Management-Platform-
+Digital Examination Management Platform is an online exam system for setup online quiz with so many functionality.
+It is a PHP,MySQL project with quizzes of different subjects.
 
-## Updated Features (2026)
-- **Personalized**: Customized for Divya Kumari from Cimage Group of Institutions, Patna
+## Features
 - **New Subjects**: C Programming, Java, Python, Data Structures, DBMS, Networking
 - **60 Questions**: 10 multiple-choice questions per subject
 - **Beginner to Intermediate Level**: Suitable for programming students
+- Forgot Password,Download report,etc.
 
 ## Installation & Setup
 
 ### Step 1: Install Web Server Environment
 You need a web server with PHP and MySQL. Recommended options:
 - **XAMPP** (https://www.apachefriends.org/) - Easiest for beginners
-- **WAMP** (http://www.wampserver.com/)
-- **MAMP** (for Mac)
 
 ### Step 2: Database Setup
 **Option A: Using the provided script (Recommended)**
@@ -32,7 +30,7 @@ You need a web server with PHP and MySQL. Recommended options:
 1. Copy the entire project folder to your web server's document root:
    - XAMPP: `C:\xampp\htdocs\`
    - WAMP: `C:\wamp\www\`
-2. Access the application at: `http://localhost/Online-Exam-System--master/`
+2. Access the application at: `http://localhost/exam`
 
 ### Step 4: Admin Access
 - **Email**: divyacimage06@gmail.com
@@ -59,5 +57,5 @@ You need a web server with PHP and MySQL. Recommended options:
 
 For any query or feedback contact me at divyacimage06@gmail.com.
 
-**Updated**: March 2026
+**Updated**: April 2026
 
